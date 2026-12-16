@@ -22,6 +22,16 @@ const featuredEmbedUrl = 'POWER_LINES_FEATURED_YOUTUBE_EMBED_URL';
 if (isUrl(featuredEmbedUrl) && document.querySelector('#featured-video')) document.querySelector('#featured-video').innerHTML = `<iframe title="Power Lines official video" loading="lazy" src="${featuredEmbedUrl}" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
 
 const menu = document.querySelector('.menu-toggle'), nav = document.querySelector('#site-nav');
+// Include the filmography on older pages and generated music library articles.
+if (nav && !nav.querySelector('a[href="/filmography/"]')) {
+  const videosLink = nav.querySelector('a[href$="videos.html"]');
+  if (videosLink) {
+    const filmLink = document.createElement('a');
+    filmLink.href = '/filmography/';
+    filmLink.textContent = 'Film & Television';
+    videosLink.before(filmLink);
+  }
+}
 if (menu && nav) {
   menu.addEventListener('click', () => { const open = menu.getAttribute('aria-expanded') === 'true'; menu.setAttribute('aria-expanded', String(!open)); nav.classList.toggle('open', !open); });
   nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { menu.setAttribute('aria-expanded','false'); nav.classList.remove('open'); }));

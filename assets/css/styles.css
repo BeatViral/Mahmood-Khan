@@ -35,3 +35,14 @@ body.press-page .story{background:#0a151d!important;color:#f4e6ca}body.press-pag
 
 @media(min-width:761px) and (max-width:1450px){.site-header{gap:20px}#site-nav{gap:12px;flex-wrap:wrap;justify-content:flex-end;max-width:74%}}
 .radio-new{display:inline-block;vertical-align:super;color:var(--gold);font:700 8px/1.2 var(--sans);letter-spacing:.04em}
+
+/* Allow the full primary menu to wrap between links on smaller screens. */
+#site-nav a[aria-current="page"]{color:var(--gold);opacity:1}
+@media(min-width:761px){
+  .site-header{gap:20px}
+  .site-header .wordmark,#site-nav a{white-space:nowrap}
+  #site-nav{flex-wrap:wrap;justify-content:flex-end;gap:8px clamp(12px,1.1vw,24px);max-width:calc(100% - 196px)}
+}
+@media(max-width:760px){
+  #site-nav.open{max-height:100vh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain}
+}
