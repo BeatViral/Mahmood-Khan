@@ -103,6 +103,35 @@ details b{color:#75351f}
 @media(max-width:620px){header nav a[href="#ensemble"]{display:inline}header nav a[href="#release"]{display:none}header nav{gap:12px}.stage{width:100%}}
 @media(max-width:380px){header nav a[href="#ensemble"]{display:none}}
 .tourlist{border-color:#f3bb7875;margin-bottom:20px}.tourlist summary,.tourlist b{color:var(--gold)}
+
+.lead{padding-top:clamp(46px,5vw,78px);padding-bottom:clamp(143px,13vw,205px)}
+#summary{padding:clamp(42px,5vw,74px) 0}
+#summary .split{gap:6%;grid-template-columns:1fr 1fr}
+#summary h2{font-size:clamp(38px,4vw,60px)}
+#summary .label{margin-bottom:14px}
+#summary .links{margin-top:22px}
+#summary .btn{background:var(--ink);color:var(--paper)}
+#summary .btn:hover{background:#28524e}
+#summary .split p:not(.label){margin:0 0 12px}
+.proof{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:4%;border-top:1px solid #10222250;padding-top:26px;margin-top:38px}
+.proof span{display:block;font-size:14px;line-height:1.5;margin-top:7px;max-width:36ch}
+.proof strong{font:400 clamp(30px,3.1vw,46px)/1.1 var(--serif);color:var(--rust)}
+#details{padding:50px 0 0;background:#102222}
+.fold{margin:0;border-top:1px solid #f3bb7850;padding:0}
+.fold>summary{display:flex;gap:22px;align-items:center;padding:24px 0;color:var(--paper);list-style:none;font:400 clamp(23px,2.6vw,36px)/1.18 var(--serif)}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary::after{content:'+';margin-left:auto;color:var(--gold)}
+.fold[open]>summary::after{content:'−'}
+.fold>summary:hover{color:var(--gold)}
+.fold>summary span{font:700 13px Manrope,Arial,sans-serif;color:var(--gold)}
+.fold>section{padding-top:52px;padding-bottom:55px}
+.fold p:not(.label,.fine){font-size:1em}
+.fold details p{font-size:15px}
+#watch{padding-top:62px;padding-bottom:65px}
+#contact{padding-top:60px}
+#contact blockquote{margin-top:0}
+@media(max-width:850px){.lead{padding-bottom:235px}#summary .split{grid-template-columns:1fr;gap:20px}.proof{grid-template-columns:1fr 1fr;gap:22px}.proof>div:first-child{grid-column:1/-1}.proof>div:first-child strong{font-size:clamp(36px,8vw,46px)}.proof strong{font-size:25px}.proof span{font-size:13px}.fold>summary{gap:12px}}
+@media(max-width:620px){.lead{padding:42px 0 240px}.hero .links{gap:16px}.hero .links a{font-size:13px}.proof{margin-top:25px}#summary .links{gap:16px}}
 </style>
 </head>
 <body>
@@ -164,13 +193,27 @@ details b{color:#75351f}
 </g></svg>
 <header class="wrap"><a href="/" class="brand">MAHMOOD <i>KHAN</i></a><nav aria-label="Project"><a href="#ensemble">Live band</a><a href="#release">Campaign</a><a href="#watch">Watch</a><a href="#contact">Enquire ↗</a></nav></header>
 <div class="wrap lead">
-<p class="label">Four songs · One film · A touring ensemble</p>
+<p class="label">A recording residency · A film · A live tour</p>
 <h1>Modern Folk<i>Saudi Arabia</i></h1>
 <p class="sub">An ancient musical world.<br>A new sound waiting to be discovered.</p>
-<div class="links"><a class="btn" href="#ensemble">Discover the live band ↓</a><a href="#watch">Watch the performances</a></div>
+<div class="links"><a class="btn" href="#summary">The proposal ↓</a><a href="#watch">Watch the performances</a></div>
 </div>
 </div>
-<section class="light" id="residency">
+<section class="light" id="summary"><div class="wrap">
+<div class="split">
+<div><p class="label">The proposal at a glance</p>
+<h2>Four pop records.<br>One feature film.<br><i>A Saudi–Australian band on the world stage.</i></h2></div>
+<div><p>Australian songwriter and producer Mahmood Khan invites Saudi cultural partners to back a new touring ensemble from its very first rehearsal.</p>
+<p>Saudi musicians and Khan will reimagine four of his original songs around traditional Saudi instruments. A feature documentary will follow the making of the records. The ambition is to take that same band to festivals and concert halls worldwide.</p>
+<p><strong>Commission the full project or back one stage</strong> &mdash; the residency, the international release or the tour.</p>
+<div class="links"><a class="btn" href="#contact">Discuss a commission ↗</a><a href="#details">Explore the details ↓</a></div></div></div>
+<div class="proof" id="audience" aria-label="Mahmood Khan’s track record">
+<div><strong>Over 100 million views</strong><span>Reported across Mahmood’s online catalogue on YouTube and his wider video network.</span></div>
+<div><strong>Billboard No. 1</strong><span>Classical Crossover Albums · USA<br>With Willoughby Symphony Orchestra</span></div>
+<div><strong>ARIA No. 1</strong><span>Physical Singles · Australia<br><em>Like the River</em> live at Sydney Opera House</span></div>
+</div></div></section>
+<div id="details"><p class="wrap label" style="margin:0 auto 24px">Project details</p>
+<details class="fold" id="residency"><summary class="wrap"><span>01</span>The residency &amp; documentary</summary><section class="light">
 <div class="wrap split">
 <div><p class="label">The residency</p><h2>What if the sound of the next international hit <i>is already here?</i></h2></div>
 <div class="story">
@@ -180,8 +223,8 @@ details b{color:#75351f}
 <p>Together they would build four contemporary pop recordings around Saudi instruments, with the ambition of reaching listeners worldwide.</p>
 <p>A documentary would follow the musicians from the places that shaped their sound to the rehearsal room and the final take. We would hear each song change and meet the person whose idea changed it.</p>
 <div class="links"><a href="https://ich.unesco.org/en/RL/almezmar-drumming-and-dancing-with-sticks-01011">Almezmar in the Hijaz ↗</a><a href="https://www.spa.gov.sa/N2463609">Saudi Rhythms in Aseer ↗</a></div>
-</div></div></section>
-<section class="tour" id="ensemble"><div class="wrap">
+</div></div></section></details>
+<details class="fold" id="ensemble"><summary class="wrap"><span>02</span>The live band &amp; international tour</summary><section class="tour"><div class="wrap">
 <div class="split"><div>
 <p class="label">The live ensemble</p>
 <h2>Born in Saudi Arabia.<br><i>Live around the world.</i></h2>
@@ -219,22 +262,8 @@ details b{color:#75351f}
 <p><b>Middle East, Asia &amp; Australia</b> &nbsp; Dubai Opera, Fuji Rock Festival, Rainforest World Music Festival, Singapore’s Esplanade, Sydney Festival and Melbourne International Jazz Festival.</p></details>
 <p class="fine">These are proposed stages and programming ambitions. All appearances would be subject to invitations, funding and agreements.</p>
 <div class="links"><a href="#watch">Watch Mahmood with the band and orchestra ↓</a><a href="#contact">Explore the commission ↓</a></div>
-</div></section>
-<section class="records" id="watch"><div class="wrap">
-<p class="label">From the performance archive</p>
-<h2>Hear the idea at work.</h2>
-<p class="intro">More than twenty years ago, Mahmood brought the feel of Black American funk from his years in Los Angeles studios into rehearsals with Pakistani folk musicians. With support from Alliance Française, that experiment became Modern Folk.</p>
-<div class="grid">
-<a class="clip" href="https://www.youtube.com/watch?v=7-fGXf6QjUI" aria-label="Watch Modern Folk on YouTube, Pakistan · The early experiment"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/7-fGXf6QjUI/hqdefault.jpg" alt=""></span><strong>Modern Folk</strong><small>Pakistan · The early experiment</small></a>
-<a class="clip" href="https://www.youtube.com/watch?v=AH6Yaln1SJQ" aria-label="Watch Janeman on YouTube, With Nusrat Fateh Ali Khan"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/AH6Yaln1SJQ/hqdefault.jpg" alt=""></span><strong>Janeman</strong><small>With Nusrat Fateh Ali Khan</small></a>
-<a class="clip" href="https://www.youtube.com/watch?v=Du0hNFp462g" aria-label="Listen to Club Mix on YouTube, Featuring Nusrat Fateh Ali Khan"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/Du0hNFp462g/hqdefault.jpg" alt=""></span><strong>Club Mix</strong><small>Featuring Nusrat Fateh Ali Khan</small></a>
-<a class="clip" href="https://www.youtube.com/watch?v=yr-GOsuLKSA" aria-label="Watch Like the River on YouTube, Live at Sydney Opera House"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/yr-GOsuLKSA/hqdefault.jpg" alt=""></span><strong>Like the River</strong><small>Live at Sydney Opera House</small></a>
-<a class="clip" href="https://www.youtube.com/watch?v=kORSg1PN-mY" aria-label="Watch Merry Go Round on YouTube, World pop with the Australian band"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/kORSg1PN-mY/hqdefault.jpg" alt=""></span><strong>Merry Go Round</strong><small>World pop with the Australian band</small></a>
-<a class="clip" href="https://www.youtube.com/watch?v=tciYjlFc0Fs" aria-label="Watch Merry Go Round on YouTube, Live on Channel Nine · Today Extra"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/tciYjlFc0Fs/hqdefault.jpg" alt=""></span><strong>Merry Go Round</strong><small>Live on Channel Nine · Today Extra</small></a>
-<a class="clip" href="https://www.youtube.com/watch?v=2PKWQTnO2bk" aria-label="Watch Jagamarra on YouTube, Willoughby Symphony Orchestra &amp; Gambirra Mob"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/2PKWQTnO2bk/hqdefault.jpg" alt=""></span><strong>Jagamarra</strong><small>Willoughby Symphony Orchestra &amp; Gambirra Mob</small></a>
-<a class="clip" href="https://www.youtube.com/watch?v=7fHLeQqwqpY" aria-label="Watch Go On on YouTube, Willoughby Symphony Orchestra"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/7fHLeQqwqpY/hqdefault.jpg" alt=""></span><strong>Go On</strong><small>Willoughby Symphony Orchestra</small></a>
-</div></div></section>
-<section class="light" id="release"><div class="wrap">
+</div></section></details>
+<details class="fold" id="release"><summary class="wrap"><span>03</span>Records, radio, television &amp; festivals</summary><section class="light"><div class="wrap">
 <p class="label">The international release campaign</p>
 <h2>How far could <i>four songs</i> travel?</h2>
 <div class="history">
@@ -273,13 +302,17 @@ details b{color:#75351f}
 </div></article>
 </div>
 <p class="fine">All named outlets, festivals and platforms are prospective targets. Distribution, programming and licensing require separate agreements. Chart performance and audience reach cannot be guaranteed.</p>
-</div></section>
-<section class="reach" id="audience"><div class="wrap">
-<p class="label">YouTube &nbsp; / &nbsp; Historical audience figures</p><h2>More than 52 million views.</h2>
-<div class="numbers"><div><strong>52,656,062</strong><span>Worldwide lifetime views recorded by July 2011</span></div><div><strong>8,823,242</strong><span>Views in one month alone · 18 June – 18 July 2011</span></div></div>
-<p class="fine">Source: YouTube Content Manager, July 2011. Both figures cover all claimed content under Mahmood Khan’s historical management account. They measure plays across that catalogue, distinct from unique viewers or current artist channel totals.</p>
-</div></section>
-<section class="light" id="work"><div class="wrap">
+</div></section></details>
+<details class="fold" id="commission"><summary class="wrap"><span>04</span>Three ways to back the project</summary><section class="tour"><div class="wrap"><p class="label">An invitation to commission Modern Folk</p>
+<h2>Back the band <i>from the first note.</i></h2>
+<p>Beat Viral invites Saudi ministries, cultural institutions, broadcasters and commercial partners to commission the full production or support an individual stage. Our ambition is a multi-year home for the ensemble, with new repertoire and opportunities for more Saudi musicians to join each season.</p>
+<div class="trio">
+<div><p class="label">Stage I</p><h3>Fund the residency</h3><p>Bring Saudi musicians and Mahmood together to arrange and record four songs. Film the journey and produce the feature documentary.</p></div>
+<div><p class="label">Stage II</p><h3>Launch the records</h3><p>Produce four music videos and take the singles and film to radio programmers, festivals, broadcasters and international distributors.</p></div>
+<div><p class="label">Stage III</p><h3>Take the band on tour</h3><p>Back the ensemble’s rehearsals, Saudi debut, international bookings and orchestral arrangements. Bring the musicians into classrooms and concert halls around the world.</p></div>
+</div>
+</div></section></details>
+<details class="fold" id="work"><summary class="wrap"><span>05</span>Mahmood Khan’s track record</summary><section class="light"><div class="wrap">
 <p class="label">Mahmood Khan · Selected collaborations</p>
 <h2>From Hunza to the concert hall</h2>
 <div class="history">
@@ -296,19 +329,36 @@ details b{color:#75351f}
 <article><div><p class="label">Australia · Orchestra</p><h3>Willoughby Symphony</h3></div><div>
 <p>In 2019, Mahmood took his songs to Trackdown Studios and The Concourse in Chatswood with the Willoughby Symphony Orchestra. Conductor and arranger David Griffin and the voices of Gambirra Mob helped give the songs a new identity. The album reached No. 1 on Billboard’s Classical Crossover Albums chart.</p>
 <div class="links"><a href="https://www.youtube.com/watch?v=N6BuWt-4DlQ">Watch Sydney ↗</a><a href="/#orchestral-work">Explore the orchestral recordings</a><a href="/filmography/">Film &amp; television</a></div></div></article>
+</div></div></section></details>
+</div>
+<section class="records" id="watch"><div class="wrap">
+<p class="label">From the performance archive</p>
+<h2>Hear the idea at work.</h2>
+<p class="intro">More than twenty years ago, Mahmood brought the feel of Black American funk from his years in Los Angeles studios into rehearsals with Pakistani folk musicians. With support from Alliance Française, that experiment became Modern Folk.</p>
+<div class="grid">
+<a class="clip" href="https://www.youtube.com/watch?v=7-fGXf6QjUI" aria-label="Watch Modern Folk on YouTube, Pakistan · The early experiment"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/7-fGXf6QjUI/hqdefault.jpg" alt=""></span><strong>Modern Folk</strong><small>Pakistan · The early experiment</small></a>
+<a class="clip" href="https://www.youtube.com/watch?v=AH6Yaln1SJQ" aria-label="Watch Janeman on YouTube, With Nusrat Fateh Ali Khan"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/AH6Yaln1SJQ/hqdefault.jpg" alt=""></span><strong>Janeman</strong><small>With Nusrat Fateh Ali Khan</small></a>
+<a class="clip" href="https://www.youtube.com/watch?v=Du0hNFp462g" aria-label="Listen to Club Mix on YouTube, Featuring Nusrat Fateh Ali Khan"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/Du0hNFp462g/hqdefault.jpg" alt=""></span><strong>Club Mix</strong><small>Featuring Nusrat Fateh Ali Khan</small></a>
+<a class="clip" href="https://www.youtube.com/watch?v=yr-GOsuLKSA" aria-label="Watch Like the River on YouTube, Live at Sydney Opera House"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/yr-GOsuLKSA/hqdefault.jpg" alt=""></span><strong>Like the River</strong><small>Live at Sydney Opera House</small></a>
+<a class="clip" href="https://www.youtube.com/watch?v=kORSg1PN-mY" aria-label="Watch Merry Go Round on YouTube, World pop with the Australian band"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/kORSg1PN-mY/hqdefault.jpg" alt=""></span><strong>Merry Go Round</strong><small>World pop with the Australian band</small></a>
+<a class="clip" href="https://www.youtube.com/watch?v=tciYjlFc0Fs" aria-label="Watch Merry Go Round on YouTube, Live on Channel Nine · Today Extra"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/tciYjlFc0Fs/hqdefault.jpg" alt=""></span><strong>Merry Go Round</strong><small>Live on Channel Nine · Today Extra</small></a>
+<a class="clip" href="https://www.youtube.com/watch?v=2PKWQTnO2bk" aria-label="Watch Jagamarra on YouTube, Willoughby Symphony Orchestra &amp; Gambirra Mob"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/2PKWQTnO2bk/hqdefault.jpg" alt=""></span><strong>Jagamarra</strong><small>Willoughby Symphony Orchestra &amp; Gambirra Mob</small></a>
+<a class="clip" href="https://www.youtube.com/watch?v=7fHLeQqwqpY" aria-label="Watch Go On on YouTube, Willoughby Symphony Orchestra"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/7fHLeQqwqpY/hqdefault.jpg" alt=""></span><strong>Go On</strong><small>Willoughby Symphony Orchestra</small></a>
 </div></div></section>
 </main><footer id="contact"><div class="wrap">
-<p class="label">An invitation to commission Modern Folk</p>
-<h2>Back the band <i>from the first note.</i></h2>
-<p>Beat Viral invites Saudi ministries, cultural institutions, broadcasters and commercial partners to commission the full production or support an individual stage. Our ambition is a multi-year home for the ensemble, with new repertoire and opportunities for more Saudi musicians to join each season.</p>
-<div class="trio">
-<div><p class="label">Stage I</p><h3>Fund the residency</h3><p>Bring Saudi musicians and Mahmood together to arrange and record four songs. Film the journey and produce the feature documentary.</p></div>
-<div><p class="label">Stage II</p><h3>Launch the records</h3><p>Produce four music videos and take the singles and film to radio programmers, festivals, broadcasters and international distributors.</p></div>
-<div><p class="label">Stage III</p><h3>Take the band on tour</h3><p>Back the ensemble’s rehearsals, Saudi debut, international bookings and orchestral arrangements. Bring the musicians into classrooms and concert halls around the world.</p></div>
-</div>
+<p class="label">A commissioning invitation</p>
 <blockquote>Imagine millions of people falling in love with a song and, through that song, <i>discovering Saudi Arabia.</i></blockquote>
 <p>Contact Mahmood Khan’s team to discuss a commission, a production budget or a presentation of the ensemble in your city.</p>
 <a class="btn" href="mailto:mahmoodkhanteam@gmail.com?subject=Modern%20Folk%20%E2%80%94%20Saudi%20Arabia">Discuss a commission ↗</a>
 <div class="end"><span>© 2026 Mahmood Khan · Beat Viral, Australia</span><a href="/">Mahmood Khan home ↑</a></div>
 </div></footer>
+<script>
+function showSection(){
+ const panel=document.getElementById(location.hash.slice(1));
+ if(panel && panel.classList.contains('fold')){panel.open=true;panel.scrollIntoView();}
+}
+window.addEventListener('hashchange',showSection);
+document.querySelectorAll('a[href="#ensemble"],a[href="#release"]').forEach(a=>a.addEventListener('click',()=>{document.getElementById(a.hash.slice(1)).open=true;}));
+showSection();
+</script>
 </body></html>
