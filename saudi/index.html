@@ -49,7 +49,7 @@ p:last-child{margin-bottom:0}
 .story p:first-child{font-size:1.14em}
 .records{background:#0c1b1e}
 .intro{max-width:680px;margin:22px 0 42px;color:#dfdacf}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 24px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:38px 24px}
 .clip{text-decoration:none;display:block}
 .still{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#293938;margin-bottom:16px}
 .still img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
@@ -66,11 +66,11 @@ footer{background:linear-gradient(120deg,#0c2123,#163836);padding-bottom:20px}
 blockquote{font-size:clamp(38px,4.6vw,70px);max-width:28ch;letter-spacing:-.02em}
 footer p{max-width:630px;margin:30px 0}
 .end{border-top:1px solid #ffffff36;border-bottom:none;margin-top:70px;font-size:13px}
-@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr;gap:32px}article{grid-template-columns:1fr;gap:18px}.art{height:470px;width:114%}.lead{padding-bottom:235px}nav{gap:15px}}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:850px){.split{grid-template-columns:1fr;gap:32px}article{grid-template-columns:1fr;gap:18px}.art{height:470px;width:114%}.lead{padding-bottom:235px}nav{gap:15px}}
 @media(max-width:620px){body{font-size:16px}header{gap:16px;padding:20px 0}.brand{font-size:17px}header nav a:first-child{display:none}header nav a{font-size:12px}.art{height:265px;width:141%;right:-5%}h1{font-size:16.7vw}.grid{grid-template-columns:1fr;gap:30px}.lead{padding:56px 0 246px}.label{font-size:11px}.sub{max-width:100%;font-size:clamp(17px,5.1vw,23px)}.end{gap:12px}.hero .btn{padding:12px 15px}.lead .links{gap:16px}}
 @media(max-width:395px){header nav a:nth-child(2){display:none}.lead .links a{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.still img{transition:none}}
-@media(min-width:851px){.grid{grid-template-columns:repeat(12,minmax(0,1fr))}.grid .clip{grid-column:span 3}.grid .clip:nth-child(-n+3){grid-column:span 4}}
 </style>
 </head>
 <body>
@@ -159,6 +159,7 @@ footer p{max-width:630px;margin:30px 0}
 <a class="clip" href="https://www.youtube.com/watch?v=Du0hNFp462g" aria-label="Listen to Club Mix on YouTube, Featuring Nusrat Fateh Ali Khan"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/Du0hNFp462g/hqdefault.jpg" alt=""></span><strong>Club Mix</strong><small>Featuring Nusrat Fateh Ali Khan</small></a>
 <a class="clip" href="https://www.youtube.com/watch?v=yr-GOsuLKSA" aria-label="Watch Like the River on YouTube, Live at Sydney Opera House"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/yr-GOsuLKSA/hqdefault.jpg" alt=""></span><strong>Like the River</strong><small>Live at Sydney Opera House</small></a>
 <a class="clip" href="https://www.youtube.com/watch?v=kORSg1PN-mY" aria-label="Watch Merry Go Round on YouTube, World pop with the Australian band"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/kORSg1PN-mY/hqdefault.jpg" alt=""></span><strong>Merry Go Round</strong><small>World pop with the Australian band</small></a>
+<a class="clip" href="https://www.youtube.com/watch?v=tciYjlFc0Fs" aria-label="Watch Merry Go Round on YouTube, Live on Channel Nine · Today Extra"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/tciYjlFc0Fs/hqdefault.jpg" alt=""></span><strong>Merry Go Round</strong><small>Live on Channel Nine · Today Extra</small></a>
 <a class="clip" href="https://www.youtube.com/watch?v=2PKWQTnO2bk" aria-label="Watch Jagamarra on YouTube, Willoughby Symphony Orchestra &amp; Gambirra Mob"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/2PKWQTnO2bk/hqdefault.jpg" alt=""></span><strong>Jagamarra</strong><small>Willoughby Symphony Orchestra &amp; Gambirra Mob</small></a>
 <a class="clip" href="https://www.youtube.com/watch?v=7fHLeQqwqpY" aria-label="Watch Go On on YouTube, Willoughby Symphony Orchestra"><span class="still"><img loading="lazy" src="https://i.ytimg.com/vi/7fHLeQqwqpY/hqdefault.jpg" alt=""></span><strong>Go On</strong><small>Willoughby Symphony Orchestra</small></a>
 </div></div></section>
