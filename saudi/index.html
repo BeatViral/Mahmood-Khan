@@ -113,9 +113,9 @@ details b{color:#75351f}
 #summary .btn{background:var(--ink);color:var(--paper)}
 #summary .btn:hover{background:#28524e}
 #summary .split p:not(.label){margin:0 0 12px}
-.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:3%;border-top:1px solid #10222250;padding-top:26px;margin-top:38px}
+.proof{display:grid;grid-template-columns:1.48fr 1fr .95fr 1fr .9fr;gap:2%;border-top:1px solid #10222250;padding-top:26px;margin-top:38px}
 .proof span{display:block;font-size:14px;line-height:1.5;margin-top:7px;max-width:36ch}
-.proof strong{font:400 clamp(24px,2.65vw,41px)/1.1 var(--serif);color:var(--rust)}
+.proof strong{font:400 clamp(18px,2.15vw,33px)/1.1 var(--serif);color:var(--rust)}
 #details{padding:50px 0 0;background:#102222}
 .fold{margin:0;border-top:1px solid #f3bb7850;padding:0}
 .fold>summary{display:flex;gap:22px;align-items:center;padding:24px 0;color:var(--paper);list-style:none;font:400 clamp(23px,2.6vw,36px)/1.18 var(--serif)}
@@ -130,7 +130,7 @@ details b{color:#75351f}
 #watch{padding-top:62px;padding-bottom:65px}
 #contact{padding-top:60px}
 #contact blockquote{margin-top:0}
-@media(max-width:850px){.lead{padding-bottom:235px}#summary .split{grid-template-columns:1fr;gap:20px}.proof{grid-template-columns:1fr 1fr;gap:22px}.proof strong{font-size:clamp(18px,5.2vw,32px)}.proof span{font-size:13px}.fold>summary{gap:12px}}
+@media(max-width:850px){.lead{padding-bottom:235px}#summary .split{grid-template-columns:1fr;gap:20px}.proof{grid-template-columns:1fr 1fr;gap:22px}.proof>div:first-child{grid-column:1/-1}.proof>div:first-child span{max-width:none}.proof strong{font-size:clamp(18px,5.2vw,32px)}.proof span{font-size:13px}.fold>summary{gap:12px}}
 @media(max-width:620px){.lead{padding:42px 0 240px}.hero .links{gap:16px}.hero .links a{font-size:13px}.proof{margin-top:25px}#summary .links{gap:16px}}
 </style>
 </head>
@@ -208,6 +208,7 @@ details b{color:#75351f}
 <p><strong>Commission the full project or back one stage</strong> &mdash; the residency, the international release or the tour.</p>
 <div class="links"><a class="btn" href="#contact">Discuss a commission ↗</a><a href="#details">Explore the details ↓</a></div></div></div>
 <div class="proof" id="audience" aria-label="Mahmood Khan’s track record">
+<div><strong>400M TikTok streams</strong><span>Reported by Mahmood Khan.</span></div>
 <div><strong>836M+ streams</strong><span>Across the Beat Viral catalogue, including 821M+ on Facebook.</span></div>
 <div><strong>100M+ views</strong><span>Reported across Mahmood’s video catalogue on YouTube and his wider network.</span></div>
 <div><strong>Billboard No. 1</strong><span>Classical Crossover Albums · USA<br>With Willoughby Symphony Orchestra</span></div>
