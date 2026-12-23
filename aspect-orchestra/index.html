@@ -27,14 +27,24 @@
 .orchestra-main .profile-copy p:not(.status):not(.role){font-size:14px;line-height:1.7;color:#d3d4ca;margin:0 0 16px}
 .orchestra-main .profile-copy a{font-size:12px;line-height:1.45;font-weight:600;border-bottom:1px solid #d5b57880;margin-top:auto;padding-bottom:3px}
 .orchestra-main .credit{font-size:10px;color:#a9ad9f;line-height:1.4;margin-top:9px}
-.orchestra-main .network-people{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.orchestra-main .network-people .people-card{padding:22px 25px;background:#1c211d;border-top:1px solid #bca06c60}
-.orchestra-main .network-people .profile-copy{border:0;padding:0}
-.orchestra-main .network-people .profile-art{display:none}
+.orchestra-main .network-profile{display:grid;grid-template-columns:minmax(255px,1fr) 1.9fr;align-items:center;gap:clamp(24px,3.4vw,44px);margin-top:36px;padding:clamp(22px,3vw,36px);border-top:1px solid #bca06c60;background:#1c211d;scroll-margin-top:60px}
+.network-profile p{margin:0}
+.network-identity .status{font:700 10px/1.5 var(--sans);letter-spacing:.11em;color:#d5b578}
+.network-identity h3{font:400 clamp(27px,2.7vw,34px)/1.1 var(--serif);letter-spacing:-.02em;color:#f7f0e2;margin:9px 0 6px}
+.network-identity .role{font-size:13px;font-weight:600;color:#d2b88f}
+.network-identity a{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:7px;font:700 15px/1.4 var(--sans);text-decoration:underline;text-underline-offset:5px;text-decoration-color:#d5b57890;overflow-wrap:anywhere}
+.network-identity a:hover,.network-identity a:focus-visible{color:#fff7e9;text-decoration-color:currentColor}
+.network-story{border-left:1px solid #bca06c50;padding-left:clamp(24px,3.4vw,44px);font-size:15px;color:#e3e3da}
+.network-story em{color:#f1d19d}
+.network-story .network-note{margin-top:12px;color:#bbbeaf;font-size:13px}
+@media(max-width:740px){
+  .orchestra-main .network-profile{grid-template-columns:minmax(0,1fr);gap:13px;margin-top:26px}
+  .network-story{border-left:0;border-top:1px solid #bca06c50;padding:18px 0 0}
+}
 .orchestra-main .people-card.no-photo .profile-art{display:none}
 .orchestra-main .people-card.no-photo .profile-copy{border-top:1px solid #bca06c60}
 @media(max-width:850px){.orchestra-main .people{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 22px}}
-@media(max-width:540px){.orchestra-main > .section{margin:44px 0}.orchestra-main .people,.orchestra-main .network-people{grid-template-columns:1fr;gap:24px}.orchestra-main .profile-art{aspect-ratio:4/3;max-height:285px}.orchestra-main .profile-copy{padding-top:15px}.orchestra-main .team-section .team-subheading{margin-top:26px}}
+@media(max-width:540px){.orchestra-main > .section{margin:44px 0}.orchestra-main .people{grid-template-columns:1fr;gap:24px}.orchestra-main .profile-art{aspect-ratio:4/3;max-height:285px}.orchestra-main .profile-copy{padding-top:15px}.orchestra-main .team-section .team-subheading{margin-top:26px}}
 .orchestra-main .locked-poster{width:100%;max-width:940px;margin:0 auto;display:block;background:#090705;box-shadow:0 16px 60px #0008}.orchestra-main .locked-poster svg{width:100%;height:auto;display:block}.orchestra-main .facts{max-width:940px;margin-left:auto;margin-right:auto}</style></head>
 <body class="subpage orchestra-page"><a class="skip-link" href="#main">Skip to content</a><header class="site-header" id="top"><a class="wordmark" href="/" aria-label="Mahmood Khan home">MAHMOOD <i>KHAN</i></a><button class="menu-toggle" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span class="sr-only">Open navigation</span></button><nav id="site-nav" aria-label="Primary navigation"><a href="/aspect-orchestra/" aria-current="page">Aspect Orchestra <small class="radio-new">NEW</small></a><a href="/improv-symphony/">Improv Symphony <small class="radio-new">NEW</small></a><a href="/index.html">Orchestras of the World</a><a href="/sound/">Sound Works</a><a href="/licensing/">LICENSING</a><a href="/radio-show/">Radio Show <small class="radio-new">NEW</small></a><a href="/music-library/">Music Library</a><a href="/new-album-2026.html">New Album 2026</a><a href="/videos.html">Videos</a><a href="/wiki.html">Wiki</a><a href="/press.html">Press</a></nav></header>
 <main id="main" class="orchestra-main"><h1 class="sr-only">The Art of Understanding — The Orchestra</h1><figure class="locked-poster" aria-label="The Art of Understanding — The Orchestra project poster"><svg viewBox="0 0 1024 1536" width="1024" height="1536" role="img" aria-labelledby="poster-title poster-desc" xmlns="http://www.w3.org/2000/svg"><title id="poster-title">The Art of Understanding — The Orchestra</title><desc id="poster-desc">A project in development with Aspect and Beat Viral. The discovery and development of a new orchestra, bringing talented Autistic musicians together with industry professionals. Featuring the original repertoire of Mahmood Khan. Proposed television series: six 44-minute episodes. Personal journeys, musical mentoring, ensemble rehearsals and four recorded songs. The human journey: exploring the impact of music and creative expression on mental health and quality of life, with proposed wellbeing assessments subject to specialist guidance and agreement. The Big Reveal: four original songs, filmed and professionally recorded. Mahmood Khan with the Aspect Orchestra. Sydney, 2027. Subject to funding and production arrangements.</desc><defs>
@@ -55,8 +65,20 @@
 <article class="people-card"><div class="profile-art"><span aria-hidden="true">AC</span><img src="https://vida.com.au/img/people_AnnaCosio2.jpg" alt="Anna Cosio" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.people-card').classList.add('no-photo');this.remove()"></div><div class="profile-copy"><p class="status">Commercial discussions</p><h3>Anna Cosio</h3><p class="role">Data strategy director · Vida</p><p>Specialist in data-led marketing, audience insight and campaign evaluation, with experience spanning major brands and fundraising. Anna brings an audience-first perspective to discussions about sponsor value and engagement.</p><a href="https://vida.com.au/who.html">Explore Anna’s work ↗</a><small class="credit">Photo: Vida</small></div></article>
 <article class="people-card"><div class="profile-art"><span aria-hidden="true">AB</span><img src="https://regionillawarra.com.au/wp-content/uploads/sites/10/2024/11/Annette-Brown-WollCon-CEO-1200x815.jpeg" alt="Annette Brown" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.people-card').classList.add('no-photo');this.remove()"></div><div class="profile-copy"><p class="status">Support under discussion</p><h3>Annette Brown</h3><p class="role">CEO · Wollongong Conservatorium of Music</p><p>Music education and performing arts leader, formerly general manager of Sydney Eisteddfod and an orchestra manager at Willoughby Symphony Orchestra. Annette has offered rehearsal space at WollCon and identified potential student and music therapy connections; arrangements remain to be agreed.</p><a href="https://wollcon.com.au/staff/annette-brown/">Explore Annette’s work ↗</a><small class="credit">Photo: Vicky Wallace / Region Illawarra</small></div></article>
 
-</div><h3 class="team-subheading">International creative connections</h3><div class="people network-people"><article class="people-card"><div class="profile-copy"><p class="status">Creative network · India</p><h3>Ravjot Ahluwalia</h3><p class="role">Director · Stich Tunes Pvt Ltd</p><p>Longstanding creative collaborator of Mahmood Khan. Their development of India’s Modern Folk draws on Ravjot’s experience in artist liaison, regional music research, production coordination and artist management. Any role in The Art of Understanding remains to be agreed.</p><a href="https://ravjotahluwalia.com/">Explore Ravjot’s work ↗</a></div></article>
-<article class="people-card"><div class="profile-copy"><p class="status">Creative network · India</p><h3>Stich Tunes</h3><p class="role">Indian music &amp; production company</p><p>Production and cultural collaboration company with connections across India’s music, film, entertainment and post-production sectors. Working with Beat Viral on the separate proposed India’s Modern Folk project; no Aspect production commitment is implied.</p></div></article></div></section>
+</div>
+<article class="network-profile" id="ravjot-ahluwalia" aria-labelledby="ravjot-name">
+  <div class="network-identity">
+    <p class="status">Creative network · India</p>
+    <h3 id="ravjot-name">Ravjot Ahluwalia</h3>
+    <p class="role">Director · Stich Tunes Pvt Ltd</p>
+    <a href="https://ravjotahluwalia.com/">ravjotahluwalia.com<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M3.5 3H13v9.5"/></svg></a>
+  </div>
+  <div class="network-story">
+    <p>Ravjot and Mahmood Khan are longtime collaborators. Through Stich Tunes and Beat Viral, they’re developing <em>India’s Modern Folk</em>, drawing on Ravjot’s experience in regional music research and artist management.</p>
+    <p class="network-note">This collaboration is separate from the Aspect Orchestra.</p>
+  </div>
+</article>
+</section>
 
 <section class="contact"><p class="eyebrow">Creative &amp; cultural partnerships</p><h2>Help bring the series to life.</h2><p>We welcome conversations with cultural venues, institutions and prospective funding partners. All partnerships are subject to agreement.</p><a href="mailto:mahmoodkhanteam@gmail.com">Contact Beat Viral Music ↗</a></section></main>
 <footer class="orchestra-footer"><a class="wordmark" href="/">MAHMOOD <i>KHAN</i></a><p>© 2026 Mahmood Matloob / Beat Viral Music.</p><div class="site-privacy-links"><a href="/privacy/">Privacy</a><button type="button" class="analytics-settings" id="analytics-settings" hidden>Analytics choices</button></div></footer><section class="analytics-choice" id="analytics-choice" aria-labelledby="analytics-choice-title" hidden>
